@@ -1,0 +1,20 @@
+{
+  "name": "kfix",
+  "package": "kfix",
+  "version": "1.0.0",
+  "title": "مكتبة kfix — مكتبة kfix للغة APL للغة APL",
+  "description": "مكتبة kfix للغة APL. كلمات عربية للغة APL تلف حزمة kfix.",
+  "entry": "kfix_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kfix"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kfix"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kfix"
+}
